@@ -1,0 +1,24 @@
+name: Sürüm yayınla
+
+on:
+  push:
+    branches: [main]
+    paths: ['version.txt']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: APK'yı sürüm olarak yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(cat version.txt | tr -d '[:space:]')
+          gh release create "v$V" nyzhoca_Ceviri.apk \
+            --title "nyzhoca_Çeviri $V" \
+            --notes-file notes.txt --latest
