@@ -1,7 +1,3 @@
 Yenilikler:
-- Menü uyarısı: domuz eti, alkol ve seçtiğiniz alerjenler kırmızıyla işaretlenir (kamera ekranlarında çatal-bıçak düğmesi).
-- Fiyatlar Türk lirası karşılığıyla gösterilir.
-- Durum kartları: restoran, otel, ulaşım, eczane, doktor, acil durum için hazır cümleler; kendi cümleleriniz.
-- Sağlık kartı: kan grubu, alerji ve ilaç bilgileriniz karşı tarafın dilinde büyük yazıyla.
-- Ders / toplantı: canlı altyazı, çeviri ve Claude ile özet; not paylaşma.
-- Üst çubukta bağlantı durumu, daha küçük konuşma düğmeleri.
+- Dil ekle: dil seçicinin en altındaki "Dil ekle…" ile listede olmayan bir dili kendiniz ekleyebilirsiniz.
+- Üst çubuktaki logo büyütüldü.
